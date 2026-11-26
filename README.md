@@ -1,5 +1,6 @@
 # ugN2T 客户端 · 使用说明
-官方网站 → https://uglife.cn    https://uglife.cn/en
+官方网站 → https://uglife.cn    
+          https://uglife.cn/en
 > **这是一个用爱发电的闭源联机工具。** 作者 tudouni，联系 QQ：601083006。  
 > **非营利用途可以免费下载、运行和分发**；想商用或盈利，请先联系我协商。  
 > 不提供源码，不是开源项目，也不是 source-available。本目录就是客户端仓库的全部内容。
